@@ -1,0 +1,50 @@
+name: fitrota
+description: Rastreador Universal de Rotas - Background Real
+version: 3.0.0+1
+
+environment:
+  sdk: '>=2.17.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Gerenciamento de estado
+  provider: ^6.0.5
+  
+  # GPS e localização
+  geolocator: ^9.0.2
+  permission_handler: ^10.4.5
+  
+  # RASTREAMENTO EM BACKGROUND - NOVOS
+  background_locator_2: ^2.0.6
+  flutter_background_service: ^5.1.0
+  wakelock: ^0.6.2
+  
+  # Mapas - OpenStreetMap (100% GRATUITO)
+  flutter_map: ^4.0.0
+  latlong2: ^0.8.2
+  http: ^0.13.6
+  
+  # Storage local
+  shared_preferences: ^2.1.1
+  path_provider: ^2.0.15
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # Exportação de dados
+  csv: ^5.0.2
+  
+  # Utils
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.3
+  hive_generator: ^2.0.0
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
