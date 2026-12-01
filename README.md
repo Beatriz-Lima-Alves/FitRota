@@ -59,3 +59,9 @@ Projeto desenvolvido originalmente como base de estudo prático de geolocalizaç
 * Atualização das dependências e compatibilidade com as versões mais recentes do Flutter SDK.
 * Exportação de histórico de rotas e visualização detalhada em mapa.
 * Adição de testes unitários para os cálculos de distância e velocidade média.
+
+## Capturas de Tela
+
+| Tela Inicial | Rastreamento Ativo | Histórico de Rotas |
+| :---: | :---: | :---: |
+| ![Tela Inicial](docs/screenshots/tela-inicial.jpg) | ![Rastreamento Ativo](docs/screenshots/rastreamento-ativo.jpg) | ![Histórico de Rotas](docs/screenshots/historico-rotas.jpg) |
