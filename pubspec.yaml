@@ -3,7 +3,7 @@ description: Rastreador Universal de Rotas - Background Real
 version: 3.0.0+1
 
 environment:
-  sdk: '>=2.17.0 <4.0.0'
+  sdk: '>=3.0.0 <4.0.0'
   flutter: ">=3.0.0"
 
 dependencies:
@@ -15,12 +15,11 @@ dependencies:
   
   # GPS e localização
   geolocator: ^9.0.2
-  permission_handler: ^10.4.5
+  permission_handler: ^12.0.0
   
   # RASTREAMENTO EM BACKGROUND - NOVOS
-  background_locator_2: ^2.0.6
   flutter_background_service: ^5.1.0
-  wakelock: ^0.6.2
+  wakelock_plus: 1.2.1
   
   # Mapas - OpenStreetMap (100% GRATUITO)
   flutter_map: ^4.0.0
